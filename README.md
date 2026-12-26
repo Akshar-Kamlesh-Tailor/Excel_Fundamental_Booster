@@ -56,8 +56,8 @@ flowchart TD
 
 ## 🎓 Student Grades
 
-![Student data](screenshots/Screenshot-1.png)
-![Student analysis](screenshots/Screenshot-2.png)
+![Student data](Screenshots/Screenshot-1.png)
+![Student analysis](Screenshots/Screenshot-2.png)
 
 ### 🏅 Grading Logic
 
@@ -98,9 +98,9 @@ flowchart LR
 
 ## 💰 Sales Data
 
-![Sales data](screenshots/Screenshot-3.png)
-![Sales matrix and lookups](screenshots/Screenshot-4.png)
-![Advanced lookups](screenshots/Screenshot-5.png)
+![Sales data](Screenshots/Screenshot-3.png)
+![Sales matrix and lookups](Screenshots/Screenshot-4.png)
+![Advanced lookups](Screenshots/Screenshot-5.png)
 
 ### 🏷 Discount Logic
 
@@ -140,8 +140,8 @@ flowchart LR
 
 ## 👥 Employee Data
 
-![Employee directory](screenshots/Screenshot-6.png)
-![Employee analysis](screenshots/Screenshot-7.png)
+![Employee directory](Screenshots/Screenshot-6.png)
+![Employee analysis](Screenshots/Screenshot-7.png)
 
 ### 🔍 Lookup Flow
 
@@ -204,7 +204,7 @@ flowchart LR
 ```
 📦 PR-1-Fundamental-Booster
  ┣ 📊 PR__1_Fundamental_Booster.xlsx
- ┣ 📂 screenshots
+ ┣ 📂 Screenshots
  ┃ ┗ 🖼 Screenshot-1.png … Screenshot-7.png
  ┗ 📄 README.md
 ```
